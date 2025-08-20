@@ -1,0 +1,31 @@
+<div class="container custom-container">
+  <div class="col-md-12">
+
+    <h3 class="mb-3 text-center">Ajouter un employé</h3>
+
+    <form [formGroup]="employeeForm">
+
+    <div class="form-group">
+      <input type="text" formControlName="name" class="form-control" placeholder="Nom & prénom">
+    </div>
+
+    <div class="form-group">
+      <input type="text" formControlName="email" class="form-control" placeholder="Email">
+    </div>
+
+    <div class="form-group">
+      <input type="text" formControlName="phone" class="form-control" placeholder="Téléphone">
+    </div>
+
+    <div class="form-group">
+      <button class="btn btn-success  " (click)="addEmployee()">Ajouter l'employé</button>
+    </div>
+
+    <div class="form-group">
+      <button class="btn btn-success " routerLink="/employee-list">Liste des employés</button>
+    </div>
+
+    </form>
+
+  </div>
+</div>
